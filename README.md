@@ -1,6 +1,6 @@
 # tilth
 
-# Public Archive of the recently deleted: https://github.com/jahala/tilth
+# Public Archive while https://github.com/jahala/tilth was gone.
 
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/jahala/tilth/badge)](https://scorecard.dev/viewer/?uri=github.com/jahala/tilth)
 
